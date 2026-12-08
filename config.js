@@ -45,7 +45,7 @@ const KADO_CONFIG = {
   // 6. HALAMAN DOA & HARAPAN ("Birthday Wishes")
   judulWishes: "Birthday Wishes",
   subjudulWishes: "Selamat Ulang Tahunn kikiii",
-  isiWishes: "I wish you happiness, good health, success, and endless blessing in this new chapter of your life. May all your dreams come true, your days be filled with joy, and your heart always find peace. Thank you for being such a wonderful part of my life. I hope this year brings you everything you've been wishing for. Stay happy, stay healthy, and keep shining. I love you always. ❤️",
+  isiWishes: "Akuuu as Athaa mau ngucapinnn timaaciii udahh bertemu dan mau sama akuu inshaallahh aku berusahaa teruss untukk kamuu pokoknyaa sayanggg mau gimana pun ituu, doain yaww buatt akuu bisaa gandeng kamu sampee next chapterrr aaamiiinn. I love you always foreverrr ❤️",
 
   // 7. HALAMAN PENUTUP (Teks berganti-ganti ketik otomatis)
   teksPenutupBerganti: [
