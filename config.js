@@ -18,7 +18,7 @@ const KADO_CONFIG = {
   labelAtasCover: "A LOVE LETTER FOR YOU",
   judulCoverBaris1: "Your",
   judulCoverBaris2: "Special Day",
-  subjudulCover: "Created with love, khusus pokoknya buat kiki",
+  subjudulCover: "LOH BERARTI BENTARR LAGII TANGGAL 10 DESEMBER DONGGG!!!, Kenalinn namanyaa Rizki Nur Aulia Putri Lahir di Pangkalan Bun 10 Desember 2026, dan tepat bangett nii bentar lagi tanggal nya pas",
 
   // 3. HALAMAN SURAT KETIK OTOMATIS ("Happy Birthday")
   judulHalamanSurat: "Selamatt Bertambahh Usiaaa",
@@ -45,7 +45,7 @@ const KADO_CONFIG = {
   // 6. HALAMAN DOA & HARAPAN ("Birthday Wishes")
   judulWishes: "Birthday Wishes",
   subjudulWishes: "Selamat Ulang Tahunn kikiii",
-  isiWishes: "Akuuu as Athaa mau ngucapinnn timaaciii udahh bertemu dan mau sama akuu inshaallahh aku berusahaa teruss untukk kamuu pokoknyaa sayanggg mau gimana pun ituu, doain yaww buatt akuu bisaa gandeng kamu sampee next chapterrr aaamiiinn. I love you always foreverrr ❤️",
+  isiWishes: "A. I love you always foreverrr ❤️",
 
   // 7. HALAMAN PENUTUP (Teks berganti-ganti ketik otomatis)
   teksPenutupBerganti: [
