@@ -24,8 +24,8 @@ const KADO_CONFIG = {
   judulHalamanSurat: "Selamatt Bertambahh Usiaaa",
   sapaanDalamKotak: "HAPPY BIRTHDAY SAYANGKUU 🤍",
   paragrafSurat: [
-    "Selamattt ulangg tahunnn Rizki Nur Aulia Putri (Kikiii) in ur special day iniii semogaa kamu selaluu enjoyy samaa kehidupanmuu saat inii dann kedepannyaa bakalann teruss berkembang pokoknyaaa.",
-    "Maaciii yaaa sudahhh selaluu berjuanggg dann gaa pernahh capekk pokoknnaa ngehadepinnn semua masaalah masalahh yangg adaaa di hidupmuu yaa sayanggg, tetapp menjadii kikiii yang ku kenalll okeeyyyy.",
+    "Halooo Guysss kan tadii di slidee sebelumm suratt inii kann udahh perkenalann gimanaa kaloo kita mengenall kikii lebihh dalammm lagiii, Rizki Nur Aulia Putri namanya gatau juga kenapa di panggill kikii.",
+    "Aku mengenalnyaa sejakk beradaa di bangku SMP disituu aku kenall Rizki not kiki, time skippedd akuu mulaii tertarik kiki for the first timee itu di tahun 2023 yangg pada saat ituu kitaa masih sama-sama lagii barengg orangg andd yappp in 2026 awall ntah kenapaa kitaa bisa dekeet lagi padahal setelahh 2023 gituu aku ngechat kiki ajaa ga sudii banget soalnyaa di readd doangg gesss, andd yappp akhirnya kita jadiann dan pas banget nihhh tanggal 10 Desember 2026 kikii bertambah usiaaa.",
     "Diii umurr yangg sama kayak peringkat Manchester United di UCL (BERCANDAA SAYANGGG), apapunn yang kamu harapkann di umurmuu yangg baru inii semogaa tercapai yaa byy dann apapunn masalahnyaa hadapinn teruss pokoknyaa selagi akuu masih bisa membantuu kamuu justt tell mee yawww, semogaaa panjangg umurr selaluuu dann jangann seringg mam pedess pedess!!!! hehehehhehe banyakinnn sayurnyaa yaa sayanggg.",
     "Athaa disinii jugaa ngewakilinn teman temann yang lainnyaaa yang mau ngucapinn kamuu jugaa sayangg cuman emangg terhalang jarakkk jadii Selamatt Ulangg Tahunn Cintaaa <3.",
     "Anddd yappp Happyy Birthdayy Sayanggg andd Semogaa yang kamu semogakan ter semogakann annjaayyy kata katakuu tuhhhh, SELAMATT ULANGG TAHUNNNN!!!.",
