@@ -59,5 +59,5 @@ const KADO_CONFIG = {
 
   // 8. MUSIK LATAR (Taruh file MP3 di folder assets/musik/lagu_spesial.mp3)
   fileMusikLokal: "assets/musik/lagu_spesial.mp3",
-  judulLaguTampil: "Our Special Song"
+  judulLaguTampil: "Stuck-Lany"
 };
