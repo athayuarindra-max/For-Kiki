@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Her Special Day 🤍</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="starfieldCanvas" aria-hidden="true"></canvas>
+  <audio id="bgMusic" loop preload="auto"></audio>
+
+  <button class="music-pill" id="musicPillBtn" aria-label="Putar atau Jeda Musik">
+    <span class="music-disc-mini" id="musicDiscMini">🎵</span>
+    <span class="music-song-name" id="musicSongName">Our Special Song</span>
+  </button>
+
+  <!-- SCENE 1: COUNTDOWN -->
+  <section id="scene-countdown" class="scene active">
+    <div class="center-stack">
+      <p class="tracked-label">MENGHITUNG HARI</p>
+      <h1 class="serif-hero">
+        <span id="cdTitleMain">Her Special Day</span><br />
+        <em id="cdTitleItalic">is Coming</em>
+      </h1>
+      <p class="italic-sub" id="cdSubtitle">Sesuatu yang indah sedang menunggu waktunya 🤍</p>
+
+      <div class="countdown-grid">
+        <div class="cd-card">
+          <span class="cd-num" id="cdDays">00</span>
+          <span class="cd-unit">HARI</span>
+        </div>
+        <div class="cd-card">
+          <span class="cd-num" id="cdHours">00</span>
+          <span class="cd-unit">JAM</span>
+        </div>
+        <div class="cd-card">
+          <span class="cd-num" id="cdMinutes">00</span>
+          <span class="cd-unit">MENIT</span>
+        </div>
+        <div class="cd-card">
+          <span class="cd-num" id="cdSeconds">00</span>
+          <span class="cd-unit">DETIK</span>
+        </div>
+      </div>
+
+      <p class="status-note" id="cdStatusNote">⏳ Menuju 10 Desember 2026 pukul 00.00 WIB... 🤍</p>
+
+      <button class="glass-pill-btn locked" id="btnOpenGift" disabled>
+        🔒 TUNGGU SAMPAI WAKTUNYA ⏳
+      </button>
+      <span class="micro-hint" id="cdMicroHint">Otomatis terbuka pada 10 Desember 2026 pukul 00.00 WIB</span>
+    </div>
+  </section>
+
+  <!-- SCENE 2: GIFT BOX -->
+  <section id="scene-giftbox" class="scene">
+    <div class="center-stack">
+      <p class="tracked-label">• ADA SESUATU UNTUKMU •</p>
+
+      <div class="gift-hero-wrap" id="giftBoxTrigger" role="button" tabindex="0" aria-label="Buka Hadiah">
+        <div class="gift-rays"></div>
+        <div class="gift-glow-orb"></div>
+
+        <svg class="gift-svg" id="giftSvg" viewBox="0 0 220 220">
+          <defs>
+            <linearGradient id="boxBodyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#8c6670" stop-opacity="0.95"/>
+              <stop offset="100%" stop-color="#4e353d" stop-opacity="0.98"/>
+            </linearGradient>
+            <linearGradient id="ribbonGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#fff0f3"/>
+              <stop offset="50%" stop-color="#f3c6cf"/>
+              <stop offset="100%" stop-color="#d49aa6"/>
+            </linearGradient>
+          </defs>
+
+          <g class="gift-base">
+            <rect x="48" y="96" width="124" height="88" rx="8" fill="url(#boxBodyGrad)" stroke="rgba(255,235,240,0.35)" stroke-width="2"/>
+            <rect x="101" y="96" width="18" height="88" fill="url(#ribbonGrad)"/>
+          </g>
+
+          <g class="gift-lid" id="giftLidGroup">
+            <rect x="40" y="76" width="140" height="22" rx="6" fill="url(#boxBodyGrad)" stroke="rgba(255,235,240,0.45)" stroke-width="2"/>
+            <rect x="101" y="76" width="18" height="22" fill="url(#ribbonGrad)"/>
+            <path d="M110 76 C84 44, 56 58, 76 76 Z" fill="url(#ribbonGrad)"/>
+            <path d="M110 76 C136 44, 164 58, 144 76 Z" fill="url(#ribbonGrad)"/>
+            <circle cx="110" cy="74" r="8" fill="#fff5f7"/>
+          </g>
+        </svg>
+      </div>
+
+      <p class="italic-sub pulse-soft">✨ Klik untuk membuka hadiahmu ✨</p>
+    </div>
+  </section>
+
+  <!-- SCENE 3: COVER HERO -->
+  <section id="scene-cover" class="scene">
+    <div class="bokeh-hearts" aria-hidden="true">
+      <span>♥</span><span>♥</span><span>♥</span><span>♥</span><span>♥</span><span>♥</span>
+    </div>
+
+    <div class="side-polaroids left-side" aria-hidden="true">
+      <div class="mini-pol mp-1"><img src="assets/foto/cover_1.jpg" alt="" /></div>
+      <div class="mini-pol mp-2"><img src="assets/foto/cover_2.jpg" alt="" /></div>
+      <div class="mini-pol mp-3"><img src="assets/foto/cover_3.jpg" alt="" /></div>
+    </div>
+
+    <div class="side-polaroids right-side" aria-hidden="true">
+      <div class="mini-pol mp-4"><img src="assets/foto/cover_4.jpg" alt="" /></div>
+      <div class="mini-pol mp-5"><img src="assets/foto/cover_5.jpg" alt="" /></div>
+      <div class="mini-pol mp-6"><img src="assets/foto/cover_6.jpg" alt="" /></div>
+    </div>
+
+    <div class="center-stack z-front">
+      <p class="tracked-label" id="coverTopLabel">• A LOVE LETTER FOR YOU •</p>
+      <h1 class="serif-display">
+        <span id="coverLine1">Your</span><br />
+        <span id="coverLine2">Special Day</span>
+      </h1>
+      <p class="italic-sub" id="coverSub">Created with love, just for you</p>
+      <div class="ornament-line"><span>🤍</span></div>
+
+      <button class="glass-pill-btn glow-btn" id="btnToLetter">
+        ♥ READ MY LETTER ➔
+      </button>
+    </div>
+  </section>
+
+  <!-- SCENE 4: TYPEWRITER LETTER -->
+  <section id="scene-letter" class="scene">
+    <div class="center-stack wide-stack">
+      <h2 class="serif-heading" id="letterPageTitle">Happy Birthday</h2>
+
+      <div class="letter-glass-card" id="letterScrollBox">
+        <p class="letter-salutation" id="letterSalutation">HAPPY BIRTHDAY SAYANGKUU 🤍</p>
+        <div class="letter-paragraphs" id="letterParagraphs"></div>
+      </div>
+
+      <div class="letter-actions">
+        <button class="text-skip-btn" id="btnSkipTyping">Tampilkan semua teks ▾</button>
+        <button class="glass-pill-btn glow-btn hidden" id="btnToMemories">
+          OUR MEMORIES ➔
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCENE 5: PHOTO GALLERY -->
+  <section id="scene-memories" class="scene">
+    <div class="center-stack wide-stack">
+      <h2 class="serif-heading" id="memoriesTitle">Our Memories</h2>
+      <p class="italic-sub small-gap" id="memoriesSubtitle">• every moment captured in love •</p>
+
+      <div class="memories-grid">
+        <div class="mem-polaroid tilt-1"><img src="assets/foto/memory_1.jpg" alt="Memory 1" /></div>
+        <div class="mem-polaroid tilt-2"><img src="assets/foto/memory_2.jpg" alt="Memory 2" /></div>
+        <div class="mem-polaroid tilt-3"><img src="assets/foto/memory_3.jpg" alt="Memory 3" /></div>
+        <div class="mem-polaroid tilt-4"><img src="assets/foto/memory_4.jpg" alt="Memory 4" /></div>
+        <div class="mem-polaroid tilt-5"><img src="assets/foto/memory_5.jpg" alt="Memory 5" /></div>
+        <div class="mem-polaroid tilt-6"><img src="assets/foto/memory_6.jpg" alt="Memory 6" /></div>
+        <div class="mem-polaroid tilt-7"><img src="assets/foto/memory_7.jpg" alt="Memory 7" /></div>
+        <div class="mem-polaroid tilt-8"><img src="assets/foto/memory_8.jpg" alt="Memory 8" /></div>
+      </div>
+
+      <button class="glass-pill-btn glow-btn" id="btnToVideo">
+        WATCH VIDEO ▶
+      </button>
+    </div>
+  </section>
+
+  <!-- SCENE 6: SPECIAL VIDEO -->
+  <section id="scene-video" class="scene">
+    <div class="center-stack wide-stack">
+      <h2 class="serif-heading" id="videoTitle">A Moment For You</h2>
+      <p class="italic-sub small-gap" id="videoSubtitle">• a special video message •</p>
+
+      <div class="video-frame-card">
+        <video id="momentVideo" playsinline controls preload="metadata"></video>
+        <button class="video-big-play" id="videoBigPlayBtn" aria-label="Putar Video">
+          ▶
+        </button>
+      </div>
+
+      <button class="glass-pill-btn glow-btn" id="btnToWishes">
+        BIRTHDAY WISHES ➔
+      </button>
+    </div>
+  </section>
+
+  <!-- SCENE 7: BIRTHDAY WISHES -->
+  <section id="scene-wishes" class="scene">
+    <div class="center-stack">
+      <div class="wishes-glass-card">
+        <h2 class="serif-heading" id="wishesTitle">Birthday Wishes</h2>
+        <p class="italic-sub wishes-sub" id="wishesSub">Happy Birthday, my love ❤️</p>
+        <p class="wishes-body" id="wishesBody"></p>
+
+        <button class="glass-pill-btn glow-btn" id="btnToFinale">
+          ONE MORE THING ➔
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCENE 8: FINALE -->
+  <section id="scene-finale" class="scene">
+    <div class="center-stack">
+      <h1 class="serif-display finale-typing-wrap">
+        <span id="finaleTypingText">Happy Birthday</span><span class="typing-cursor">|</span>
+      </h1>
+
+      <p class="italic-sub finale-line" id="finaleLine1">Thank you for being part of my life.</p>
+      <p class="italic-sub finale-line" id="finaleLine2">I hope this little gift can make your special day even more beautiful.</p>
+      <p class="forever-sign" id="finaleSign">Forever yours. 🤍</p>
+
+      <button class="glass-pill-btn" id="btnReplayStart">
+        ↺ REPLAY FROM START
+      </button>
+    </div>
+  </section>
+
+  <div class="lightbox hidden" id="lightboxOverlay">
+    <img id="lightboxPreviewImg" src="" alt="Preview Foto" />
+  </div>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
