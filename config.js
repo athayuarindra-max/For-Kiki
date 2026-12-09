@@ -45,7 +45,7 @@ const KADO_CONFIG = {
   // 6. HALAMAN DOA & HARAPAN ("Birthday Wishes")
   judulWishes: "Birthday Wishes",
   subjudulWishes: "Selamat Ulang Tahunn kikiii",
-  isiWishes: "Mungkinn aku ngerayainnyaa kaliii darii jauh duluu yaa sayangg and i hopeee youu happyy withh thiss giftt hehehhehe, emmm i wishh kamuu bakall tetapp jadii kamuu yang ku kenalll jangann pernah berubahh dari apapunn itu intinyaa tetapp jadi kamuu yaa byy dann aku berharapp kamuu kurang kurangin ngeyelnyaa kurang kuranginnn makann pedesnyaa nantii kayakk kemarenn saakitt perutt lagii haidnyaa jadi telatt kann... banyakinn mam sayurrr sama buahnyaa (jangan jerukk muluu) heran cuman bisa mam jerukk inii bocill. Selamatt Ulangg Tahunn yaa apapunn ituu aku selalu berusahaa memberikan yang terbaik untukmuu lahhh pokoknyaaa. I love you always foreverrr kiiii.... 💗",
+  isiWishes: "Mungkinn aku ngerayainnyaa kaliii inii darii jauh duluu yaa sayangg and i hopeee youu happyy withh thiss giftt hehehhehe, emmm i wishh kamuu bakall tetapp jadii kamuu yang ku kenalll jangann pernah berubahh dari apapunn itu intinyaa tetapp jadi kamuu yaa byy dann aku berharapp kamuu kurang kurangin ngeyelnyaa kurang kuranginnn makann pedesnyaa nantii kayakk kemarenn saakitt perutt lagii haidnyaa jadi telatt kann... banyakinn mam sayurrr sama buahnyaa (jangan jerukk muluu) heran cuman bisa mam jerukk inii bocill. Selamatt Ulangg Tahunn yaa apapunn ituu aku selalu berusahaa memberikan yang terbaik untukmuu lahhh pokoknyaaa. I love you always foreverrr kiiii.... 💗",
 
   // 7. HALAMAN PENUTUP (Teks berganti-ganti ketik otomatis)
   teksPenutupBerganti: [
